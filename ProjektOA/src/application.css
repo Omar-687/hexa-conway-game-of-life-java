@@ -1,0 +1,17 @@
+.button{
+   -fx-background-color: #ffff00;;
+   -fx-border-color: blue;
+   -fx-font-family: Arial, Helvetica, sans-serif;
+   -fx-border-style: hidden;
+
+}
+
+
+.button:hover{
+    -fx-background-color: #e5e500;;
+
+}
+
+.Label:info{
+    -fx-font-family: Arial, Helvetica, sans-serif;
+}

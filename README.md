@@ -29,3 +29,7 @@ Conway's Game of Life is a classic cellular automaton where each cell's state—
 
 - **Language**: Java  
 - **IDE**: [IntelliJ IDEA](https://www.jetbrains.com/idea/)
+
+
+
+The code of the project with detailed user manual and demonstration can be found in ProjektOA folder.
